@@ -1,0 +1,18 @@
+# Protect source code, model weights, raw video, and local databases
+*.py
+*.ipynb
+__pycache__/
+*.pt
+*.onnx
+*.mp4
+*.db
+*.db-wal
+*.db-shm
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+.DS_Store
+.venv/
+venv/
